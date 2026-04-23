@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+
+# Database
+factory_os.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
